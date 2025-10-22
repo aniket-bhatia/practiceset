@@ -8,8 +8,8 @@ int main(){
     char a2[100];
     /*scanf("%s",a1);
     scanf("%s",a2);*/
-    fgets(a1,100,stdin);
-    fgets(a2,100,stdin);
+    fgets(a1,sizeof(a1),stdin);
+    fgets(a2,sizeof(a2),stdin);
     printf("j");
 
     
